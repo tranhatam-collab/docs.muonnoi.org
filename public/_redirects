@@ -1,7 +1,6 @@
-# Allow clean trailing slash behaviors
-/docs    /system/   301
-/api     /api/      301
-/legal   /legal/    301
-
-# Optional: if you later add SPA inside docs, you can rewrite:
-# không rewrite global
+# Clean aliases → real files (no soft-404 loops)
+/docs              /system/              301
+/api               /system/api.html      301
+/api/              /system/api.html      301
+/legal             /legal/privacy.html   301
+/legal/            /legal/privacy.html   301
