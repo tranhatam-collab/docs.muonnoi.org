@@ -428,10 +428,6 @@
           <select class="lang" id="langSelect" aria-label="Chọn ngôn ngữ">
             <option value="/system/" selected>Tiếng Việt</option>
             <option value="/en/system/">English</option>
-            <option value="/fr/system/">Français</option>
-            <option value="/ja/system/">日本語</option>
-            <option value="/ko/system/">한국어</option>
-            <option value="/zh/system/">中文</option>
           </select>
           <span class="chev" aria-hidden="true"></span>
         </div>
@@ -515,7 +511,7 @@
             <strong>Link nội bộ đã gắn sẵn</strong>
             <div class="muted">Bạn tạo trang sau, hệ tự chạy. Không cần hiện link thô.</div>
             <div style="display:grid; gap:10px; margin-top:10px">
-              <button class="btn small" type="button" data-href="/api/">API Plan</button>
+              <button class="btn small" type="button" data-href="/system/api.html">API Plan</button>
               <button class="btn small" type="button" data-href="/legal/privacy.html">Privacy</button>
               <button class="btn small" type="button" data-href="/legal/terms.html">Terms</button>
               <button class="btn small" type="button" data-href="/system/architecture.html">Architecture (sau)</button>
@@ -1099,7 +1095,7 @@ public/
       <div class="itemTop"><div class="badge ok">Multi-language</div><div class="badge">Files</div></div>
       <div class="itemTitle">Mỗi ngôn ngữ là một file riêng</div>
       <div class="itemBody">
-        Dropdown điều hướng sang /en/... /fr/... /ja/... Khi nội dung sẵn, không cần sửa logic, hệ tự chạy theo đường dẫn.
+        Dropdown chỉ liệt kê ngôn ngữ đã có file (vi, en). Thêm locale khi có thư mục tương ứng.
       </div>
     </div>
   </div>
